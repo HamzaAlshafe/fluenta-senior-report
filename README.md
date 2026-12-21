@@ -4,7 +4,7 @@ Fluenta is an IoT-based automated fuel management system for companies with priv
 
 This repository holds:
 
-- `Fluenta_Senior_Project_I_Chapters_1-2.docx`: the Senior Project I report, with Chapters 1 and 2 written into the university template.
-- `Fluenta_Chapters_1-2_Overview.docx`: a short draft that summarizes Chapters 1 and 2 for the team and the supervisor.
+- `Senior_Project_I_Report_Chapters_1-3.docx`: the Senior Project I report, with the abstract and Chapters 1 to 3 written into the university template.
+- `Fluenta_Chapters_1-2_Overview.docx`: a short draft that summarizes Chapters 1 and 2 for the team and the supervisor (not yet updated for the December 21 revision).
 
 Each update to these files is committed here.
